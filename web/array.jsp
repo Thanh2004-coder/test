@@ -24,6 +24,7 @@
         <form action="ArrayServlet" method="POST">
             <p>Array = <input type="text" name="a" value="7 5 9 23 4 6 8 11"/>
             <p>Array1 = <a href="array.jsp"><input type="text" name="b" value="<%= b %>" /></a> 
+            <p>Array1 = <a href="array.jsp"><input type="text" name="b" value="<%= b %>" /></a> 
             <p>Array2 = <a href="array.jsp"><input type="text" name="c" value="<%= c %>" /></a> 
             <p>Max value = <a href="array.jsp"><input type="text" name="maxVal" value="<%= maxVal %>" /></a> 
                     
